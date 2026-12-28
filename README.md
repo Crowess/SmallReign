@@ -2,7 +2,7 @@
 
 A small village game seen from above, in 3D pixel art. You don't give orders to your villagers: you choose their jobs, mark what to gather, draw buildings block by block, and they do the rest. This is an **early test version**.
 
-![A village](pictures/village.png)
+![A village](village.png)
 
 ## Download
 
