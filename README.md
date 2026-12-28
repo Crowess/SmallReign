@@ -13,6 +13,10 @@ A small village game seen from above, in 3D pixel art. You don't give orders to 
 
 Windows 10 or 11, 64-bit. The controls are in `READ_ME.txt`, next to the game.
 
+## Update to a new version
+
+Save and close the game, download the new zip and unzip it in a new folder. Your villages and options are kept, because they are not stored in the game's folder. You can then delete the old folder.
+
 ## Something is wrong?
 
 Open an [issue](../../issues) and say what you were doing, with the version, a picture if you can, and `Player.log` from
