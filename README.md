@@ -9,6 +9,7 @@ A small village game seen from above, in 3D pixel art. You don't give orders to 
 1. Go to [**Releases**](../../releases) and download `SmallReign-<version>-Windows.zip`.
 2. Unzip the whole folder, then open `SmallReign.exe`.
 3. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**: the game is not signed yet.
+   To avoid that message: before you unzip, right-click the zip > **Properties** > tick **Unblock** > **OK**.
 
 Windows 10 or 11, 64-bit. The controls are in `READ_ME.txt`, next to the game.
 
