@@ -2,7 +2,29 @@
 
 A small village game seen from above, in 3D pixel art. You don't give orders to your villagers: you choose their jobs, mark what to gather, draw buildings block by block, and they do the rest. This is an **early test version**.
 
-![A village](village.png)
+![A village made of the building templates](pictures/village.jpg)
+
+## New in 0.2.0
+
+Choose the look, name, job and gear of each new minion before it joins the village:
+
+![The sheet of a new minion](pictures/new_minion.jpg)
+
+Build from your own drawing or from one of the 12 templates, then repaint it with the brush and the bucket:
+
+![Minions building a house](pictures/build.jpg)
+![The bucket on a roof](pictures/paint.jpg)
+
+Arm your guards in wood, stone and iron, and go after the goblins:
+
+![Guards in a goblin camp](pictures/goblins.jpg)
+
+Grow your food, and light up the village at night:
+
+![A fenced field](pictures/farm.jpg)
+![The village at night](pictures/night.jpg)
+
+The full list is in [Releases](../../releases).
 
 ## Download
 
